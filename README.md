@@ -45,6 +45,5 @@ Hopefully we can expand this project. There are a lot of areas for future work â
 ## Try it out
 
 - GitHub repo: <https://github.com/wwmuchi/Nemo>
-- Live demo: <https://matt-reviewed-literally-bye.trycloudflare.com>
 - Slides: <https://docs.google.com>
 - Demo video: <https://www.youtube.com/watch?v=0lYth1a_q84>
